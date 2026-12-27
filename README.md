@@ -1,34 +1,35 @@
-﻿# Shaik Noor Mohammed Sadiq â€” Resume
+﻿# Shaik Noor Mohammed Sadiq - Resume
 
 LaTeX source code and compiled PDF of my professional resume.
 
 **Roles:** React Developer | .NET Developer | Azure Developer  
 **Email / LinkedIn:** [update your links here]
 
-## ðŸ“„ View / Download Resume
+## View / Download Resume
+
 - [Download Resume PDF](./ShaikNoorMohammedSadiq_Resume.pdf)
 
-## ðŸ› ï¸ Tech Stack Highlighted
-- Frontend: React, JavaScript, HTML/CSS
-- Backend: .NET, C#, REST APIs
-- Cloud: Microsoft Azure
-- Tools & Practices: Git, CI/CD, Agile
+## Tech Stack Highlighted
 
-## ðŸ“ Repository Structure
+- **Frontend:** React, JavaScript, HTML/CSS
+- **Backend:** .NET, C#, REST APIs
+- **Cloud:** Microsoft Azure
+- **Tools & Practices:** Git, CI/CD, Agile
+
+## Repository Structure
+
 ```text
 .
-â”œâ”€â”€ ShaikNoorMohammedSadiq.tex   # Main LaTeX source
-â”œâ”€â”€ ShaikNoorMohammedSadiq_Resume.pdf   # Compiled resume PDF
-â”œâ”€â”€ _header.tex                  # Preamble / styling
-â”œâ”€â”€ TLCresume.sty                # Resume LaTeX style
-â””â”€â”€ sections/
-    â”œâ”€â”€ summary.tex
-    â”œâ”€â”€ education.tex
-    â”œâ”€â”€ experience.tex
-    â”œâ”€â”€ projects.tex
-    â”œâ”€â”€ skills.tex
-    â”œâ”€â”€ certification.tex
-    â”œâ”€â”€ achievements.tex
-    â””â”€â”€ activities.tex
-
-
+|-- ShaikNoorMohammedSadiq.tex       # Main LaTeX source
+|-- ShaikNoorMohammedSadiq_Resume.pdf # Compiled resume PDF
+|-- _header.tex                      # Preamble / styling
+|-- TLCresume.sty                    # Resume LaTeX style
+`-- sections/
+    |-- summary.tex
+    |-- education.tex
+    |-- experience.tex
+    |-- projects.tex
+    |-- skills.tex
+    |-- certification.tex
+    |-- achievements.tex
+    `-- activities.tex

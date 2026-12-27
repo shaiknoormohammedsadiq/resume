@@ -1,4 +1,4 @@
-# LaTeX build artifacts
+@"
 *.aux
 *.log
 *.out
@@ -15,7 +15,6 @@
 *.nav
 *.snm
 *.vrb
-
-# OS files
 .DS_Store
 Thumbs.db
+"@ | Set-Content -Path ".gitignore" -Encoding UTF8

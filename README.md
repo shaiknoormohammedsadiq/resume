@@ -6,7 +6,7 @@ LaTeX source code and compiled PDF of my professional resume.
 **Email / LinkedIn:** [update your links here]
 
 ## ðŸ“„ View / Download Resume
-- [Download Resume PDF](./Noor_mohammed_React_DotNet_Azure_Developer.pdf)
+- [Download Resume PDF](./ShaikNoorMohammedSadiq_Resume.pdf)
 
 ## ðŸ› ï¸ Tech Stack Highlighted
 - Frontend: React, JavaScript, HTML/CSS
@@ -18,7 +18,7 @@ LaTeX source code and compiled PDF of my professional resume.
 ```text
 .
 â”œâ”€â”€ ShaikNoorMohammedSadiq.tex   # Main LaTeX source
-â”œâ”€â”€ Noor_mohammed_React_DotNet_Azure_Developer.pdf   # Compiled resume PDF
+â”œâ”€â”€ ShaikNoorMohammedSadiq_Resume.pdf   # Compiled resume PDF
 â”œâ”€â”€ _header.tex                  # Preamble / styling
 â”œâ”€â”€ TLCresume.sty                # Resume LaTeX style
 â””â”€â”€ sections/
@@ -30,3 +30,5 @@ LaTeX source code and compiled PDF of my professional resume.
     â”œâ”€â”€ certification.tex
     â”œâ”€â”€ achievements.tex
     â””â”€â”€ activities.tex
+
+
